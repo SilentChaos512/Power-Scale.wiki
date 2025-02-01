@@ -30,7 +30,11 @@ Returns different values (`phase1` through `phase8`) depending on the phase of t
 
 This function takes the difficulty value supplied by all players within `radius` blocks and returns a weighted average, with players closer to the center having a higher weight (and thus a bigger impact on the final value).
 
-# Functions used in difficulty mutators
+# Functions used in player difficulty expressions
+
+## `ARMOR_VALUE()`
+
+Returns the player's total armor value. Each half piece on the armor bar is 1 point, and a full armor bar is 20 points.
 
 ## `IDLE_MULTIPLIER(multiplier)`
 
